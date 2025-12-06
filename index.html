@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Optimization: Title and Meta Tags -->
+    <title>Muhammad Ahad | Junior Game Developer, Unity & Unreal Engine Expert</title>
+    <meta name="description" content="Muhammad Ahad is a Junior Game Developer with expertise in Unity 3D and Unreal Engine (Blueprint/C#). Seeking entry-level/jr game developer roles in gameplay programming or prototyping.">
+    <meta name="keywords" content="junior game developer, jr game developer, unity developer, unreal developer, game develop, C# programmer, game programmer, gameplay developer, unity 3d, unreal engine 5, game portfolio">
+    <meta name="author" content="Muhammad Ahad">
+    <!-- End SEO Optimization -->
+    
+    <!-- 
+        Using a standard modern font stack and ensuring all CSS is internal.
+    -->
+    <style>
+        /* CSS Variables and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #10b981; /* Emerald Green */
+            --primary-dark: #059669;
+            --primary-light: #34d399;
+            --secondary: #1e293b;
+            --accent: #8b5cf6; /* Violet */
+            --accent-light: #a78bfa;
+            --background: #0f172a; /* Dark Blue/Slate */
+            --background-light: #1e293b;
+            --surface: #334155; /* Slate */
+            --text: #f8fafc; /* Near White */
+            --text-muted: #94a3b8; /* Slate Gray */
+            --gradient-primary: linear-gradient(135deg, #10b981, #06b6d4);
+            --gradient-accent: linear-gradient(135deg, #8b5cf6, #ec4899);
+            --gradient-game: linear-gradient(135deg, #10b981 0%, #8b5cf6 50%, #ec4899 100%);
+            --shadow-glow: 0 0 40px rgba(16, 185, 129, 0.3);
+            --shadow-accent: 0 0 40px rgba(139, 92, 246, 0.3);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .portfolio {
+            overflow-x: hidden;
+        }
+
+        /* Header & Navigation */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-primary);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8rem 2rem 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 4rem;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .greeting {
+            display: block;
+            color: var(--primary);
+            font-size: 1.125rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .name {
+            font-size: 4rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #f8fafc 0%, #94a3b8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .title {
+            /* SEO Keyword Integration */
+            font-size: 1.5rem;
+            background: var(--gradient-game);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .tagline {
+            font-size: 1.125rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            padding: 0.875rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: var(--background);
+            box-shadow: var(--shadow-glow);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 40px rgba(16, 185, 129, 0.4);
+        }
+
+        .btn-secondary {
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            background: transparent;
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary);
+            color: var(--background);
+        }
+
+        .hero-visual {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px; /* Ensure space for animations */
+        }
+
+        .profile-circle {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: var(--surface);
+            position: relative;
+            animation: float 6s ease-in-out infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 4px solid var(--primary);
+            box-shadow: var(--shadow-glow);
+        }
+        
+        .profile-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            transition: transform 0.3s;
+        }
+        
+        .profile-circle:hover img {
+            transform: scale(1.05);
+        }
+
+        .game-icons {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+
+        .icon {
+            position: absolute;
+            font-size: 2.5rem;
+            /* Reset color to ensure emojis render correctly */
+            color: transparent !important; 
+            text-shadow: 0 0 10px rgba(0,0,0,0.5);
+            
+            /* Center the icon visually */
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        /* Custom orbits for icons */
+        @keyframes orbit-1 {
+            0% { transform: translate(-50%, -50%) rotate(0deg) translateX(175px) rotate(0deg); opacity: 0.8; }
+            50% { opacity: 0.4; }
+            100% { transform: translate(-50%, -50%) rotate(360deg) translateX(175px) rotate(-360deg); opacity: 0.8; }
+        }
+        @keyframes orbit-2 {
+            0% { transform: translate(-50%, -50%) rotate(-120deg) translateX(175px) rotate(120deg); opacity: 0.6; }
+            50% { opacity: 0.9; }
+            100% { transform: translate(-50%, -50%) rotate(240deg) translateX(175px) rotate(-240deg); opacity: 0.6; }
+        }
+        @keyframes orbit-3 {
+            0% { transform: translate(-50%, -50%) rotate(120deg) translateX(175px) rotate(-120deg); opacity: 0.9; }
+            50% { opacity: 0.5; }
+            100% { transform: translate(-50%, -50%) rotate(480deg) translateX(175px) rotate(-480deg); opacity: 0.9; }
+        }
+        
+        .icon-1 { animation: orbit-1 8s linear infinite; }
+        .icon-2 { animation: orbit-2 10s linear infinite; }
+        .icon-3 { animation: orbit-3 12s linear infinite; }
+        
+
+        .profile-circle::before {
+            content: '';
+            position: absolute;
+            inset: -20px;
+            border-radius: 50%;
+            border: 2px solid rgba(16, 185, 129, 0.3);
+            animation: rotate 20s linear infinite;
+        }
+
+        .profile-circle::after {
+            content: '';
+            position: absolute;
+            inset: -40px;
+            border-radius: 50%;
+            border: 1px dashed rgba(139, 92, 246, 0.3);
+            animation: rotate 30s linear infinite reverse;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Section Styles */
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about {
+            padding: 6rem 0;
+            background: var(--background-light);
+        }
+
+        .about-content {
+            display: flex;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .about-visual {
+            flex-shrink: 0;
+            width: 300px;
+            height: 300px;
+            border-radius: 12px;
+            background: var(--gradient-accent);
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 40px rgba(139, 92, 246, 0.2);
+        }
+        
+        .about-visual > div {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--background);
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .about-stats {
+            display: flex;
+            gap: 3rem;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .stat-label {
+            color: var(--text-muted);
+            font-size: 0.875rem;
+        }
+
+        .availability-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .pulse {
+            width: 10px;
+            height: 10px;
+            background: var(--primary);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+
+        /* Skills Section */
+        .skills {
+            padding: 6rem 0;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-category {
+            background: var(--background-light);
+            padding: 1.5rem;
+            border-radius: 16px;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            transition: var(--transition);
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-glow);
+        }
+
+        .skill-category h3 {
+            color: var(--text);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: var(--surface);
+            color: var(--text);
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            transition: var(--transition);
+        }
+
+        .skill-tag:hover {
+            background: var(--primary);
+            color: var(--background);
+        }
+
+        .skill-tag.learning {
+            background: rgba(139, 92, 246, 0.2);
+            color: var(--accent-light);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+        }
+
+        /* Experience Section */
+        .experience {
+            padding: 6rem 0;
+            background: var(--background-light);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px; /* Adjusted for dot centering on mobile */
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--gradient-primary);
+        }
+
+        .timeline-item {
+            padding-left: 3rem;
+            position: relative;
+            margin-bottom: 2rem;
+            padding-top: 5px; /* Ensures dot aligns with top of content */
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 12px;
+            top: 15px; /* Adjust to align with content */
+            width: 18px;
+            height: 18px;
+            background: var(--primary);
+            border-radius: 50%;
+            border: 4px solid var(--background-light);
+            box-shadow: var(--shadow-glow);
+            transition: border-color 0.3s;
+        }
+        
+        .timeline-item:hover .timeline-dot {
+            border-color: var(--primary);
+            background: var(--accent);
+            box-shadow: var(--shadow-accent);
+        }
+
+        .timeline-content {
+            background: var(--background);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            transition: var(--transition);
+        }
+
+        .timeline-content:hover {
+            border-color: var(--primary);
+        }
+
+        .timeline-date {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.875rem;
+        }
+
+        .timeline-content h3 {
+            font-size: 1.2rem;
+            margin: 0.5rem 0 0.25rem;
+        }
+
+        .timeline-content h4 {
+            color: var(--text-muted);
+            font-weight: 400;
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+        }
+
+        .timeline-list {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            padding-left: 1.5rem;
+            list-style: disc;
+        }
+
+        .timeline-list li {
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Projects Section */
+        .projects {
+            padding: 6rem 0;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--background-light);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border-color: var(--accent);
+        }
+
+        .project-card.featured {
+            /* Handled by grid-template-columns for default/mobile, 
+               but setting span 2 for larger screens */
+        }
+        
+        @media (min-width: 1024px) {
+            .project-card.featured {
+                grid-column: span 2;
+            }
+        }
+
+        .project-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--accent);
+            color: var(--text);
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            z-index: 10;
+        }
+
+        .project-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* Placeholder styles */
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+        
+        /* Using unique colors/patterns for placeholders */
+        .project-image-1 { background: radial-gradient(#10b98150, #0f172a); }
+        .project-image-2 { background: radial-gradient(#8b5cf650, #0f172a); }
+        .project-image-3 { background: radial-gradient(#ef444450, #0f172a); }
+        .project-image-4 { background: radial-gradient(#f9731650, #0f172a); }
+        .project-image-5 { background: radial-gradient(#14b8a650, #0f172a); }
+        .project-image-6 { background: radial-gradient(#6366f150, #0f172a); }
+
+
+        .project-overlay {
+            width: 80px;
+            height: 80px;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            border: 3px solid var(--primary);
+            transition: var(--transition);
+            color: var(--text);
+        }
+        
+        .project-card:hover .project-overlay {
+            transform: scale(1.1);
+            border-color: var(--accent);
+            background: rgba(139, 92, 246, 0.4);
+        }
+
+        .project-info {
+            padding: 1.5rem;
+        }
+
+        .project-info h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .project-info p {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-tech span {
+            background: var(--surface);
+            color: var(--text);
+            padding: 0.3rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+        
+        .project-date {
+            font-size: 0.8rem;
+            color: var(--accent-light);
+            font-weight: 500;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .contact-card {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--background-light);
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .contact-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .contact-card p {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            color: var(--text);
+            font-size: 1.1rem;
+        }
+        
+        .contact-detail svg {
+            color: var(--primary);
+            width: 20px;
+            height: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .social-link {
+            width: 50px;
+            height: 50px;
+            background: var(--background-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text);
+            transition: var(--transition);
+        }
+
+        .social-link svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .social-link:hover {
+            background: var(--primary);
+            color: var(--background);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-glow);
+        }
+        
+        /* New styles to visually reinforce semantic tags */
+        strong {
+            color: var(--primary-light);
+            font-weight: 700; /* Ensure strong is visually bold */
+        }
+
+        em {
+            font-style: italic; /* Ensure em is visually italic */
+            color: var(--accent-light);
+        }
+
+
+        /* Footer */
+        .footer {
+            background: var(--background-light);
+            padding: 2rem;
+            text-align: center;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 6rem;
+            }
+
+            .name {
+                font-size: 3rem;
+            }
+
+            .tagline {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                order: -1;
+                margin-bottom: 2rem;
+            }
+
+            .profile-circle {
+                width: 250px;
+                height: 250px;
+                margin: 0 auto;
+            }
+            
+            /* Adjust orbit sizes for smaller circle */
+            @keyframes orbit-1 {
+                0% { transform: translate(-50%, -50%) rotate(0deg) translateX(125px) rotate(0deg); opacity: 0.8; }
+                50% { opacity: 0.4; }
+                100% { transform: translate(-50%, -50%) rotate(360deg) translateX(125px) rotate(-360deg); opacity: 0.8; }
+            }
+            @keyframes orbit-2 {
+                0% { transform: translate(-50%, -50%) rotate(-120deg) translateX(125px) rotate(120deg); opacity: 0.6; }
+                50% { opacity: 0.9; }
+                100% { transform: translate(-50%, -50%) rotate(240deg) translateX(125px) rotate(-240deg); opacity: 0.6; }
+            }
+            @keyframes orbit-3 {
+                0% { transform: translate(-50%, -50%) rotate(120deg) translateX(125px) rotate(-120deg); opacity: 0.9; }
+                50% { opacity: 0.5; }
+                100% { transform: translate(-50%, -50%) rotate(480deg) translateX(125px) rotate(-480deg); opacity: 0.9; }
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                /* Navigation hidden for smaller screens */
+                display: none; 
+            }
+            
+            .about-content {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            
+            .about-stats {
+                gap: 1.5rem;
+                justify-content: center;
+            }
+            
+            .name {
+                font-size: 2.5rem;
+            }
+            
+            .title {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .nav {
+                padding: 0.75rem 1rem;
+            }
+            .hero-buttons {
+                flex-direction: column;
+            }
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            .project-card.featured {
+                grid-column: span 1;
+            }
+            .about-visual {
+                width: 100%;
+                height: 200px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="portfolio">
+        <!-- Header -->
+        <header class="header">
+            <nav class="nav" aria-label="Main Navigation">
+                <div class="logo">Muhammad Ahad</div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="name">Muhammad Ahad</h1>
+                <!-- Reinforced with strong tags for key job roles -->
+                <p class="title"><strong>Junior Game Developer</strong> & <strong>Unity/Unreal Developer</strong></p>
+                <p class="tagline">Building immersive gaming experiences with strong C# skills, focusing on <strong>game develop</strong>ment using the <em>Unity</em> and <em>Unreal Engine</em> platforms.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-circle">
+                    <!-- Profile Image Placeholder -->
+                    <img src="https://placehold.co/350x350/1e293b/94a3b8?text=MA" alt="Muhammad Ahad Junior Game Developer Profile Picture" onerror="this.style.display='none'">
+                    <div class="game-icons">
+                        <!-- Icons orbit around the center -->
+                        <span class="icon icon-1">🎮</span>
+                        <span class="icon icon-2">🕹️</span>
+                        <span class="icon icon-3">🎯</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="section-container">
+                <h2 class="section-title">About Me - <strong>Jr Game Developer</strong></h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            As a dedicated <strong>Jr Game Developer</strong>, I possess practical experience in <em>Unity</em> and Photon-based multiplayer systems. 
+                            I have successfully completed multiple playable PC and mobile prototypes in the <em>Unity Engine</em>.
+                        </p>
+                        <p>
+                            I am skilled in building projects from the ground up — from player mechanics to network synchronization — 
+                            and highly motivated to learn, optimize, and collaborate within real-world <strong>game develop</strong>ment teams. My goal is to create compelling, high-quality interactive experiences using both <em>Unity</em> and <em>Unreal Engine</em>.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">4+</span>
+                                <span class="stat-label">Internships</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">8+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Game Engines</span>
+                            </div>
+                        </div>
+                        <div class="availability-badge">
+                            <span class="pulse"></span>
+                            Available for <strong>jr game developer</strong> roles
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="section-container">
+                <h2 class="section-title">Skills & Technologies (<strong>Unity Developer</strong> | <strong>Unreal Developer</strong>)</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>🎮 Game Engines</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Unity 3D (Core Expertise)</span>
+                            <span class="skill-tag">Unreal Engine 4/5</span>
+                            <span class="skill-tag">Construct 2</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>💻 Languages & Scripting</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">C# (Primary language for Unity)</span>
+                            <span class="skill-tag">Blueprint Visual Scripting (Unreal)</span>
+                            <span class="skill-tag">C++ (Beginner)</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>🌐 Multiplayer & Networking</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Photon PUN 2</span>
+                            <span class="skill-tag">Room & Player Sync</span>
+                            <span class="skill-tag">Lobby Systems</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>🎯 Gameplay Development</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">2D/3D Mechanics</span>
+                            <span class="skill-tag">Physics Simulation</span>
+                            <span class="skill-tag">UI/UX Implementation</span>
+                            <span class="skill-tag">Animation Integration</span>
+                            <span class="skill-tag">Level Design Basics</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>🛠️ Tools & Platforms</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Visual Studio</span>
+                            <span class="skill-tag">Git/Version Control</span>
+                            <span class="skill-tag">Windows</span>
+                            <span class="skill-tag">Android Deployment</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>📚 Currently Learning</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag learning">ECS/DOTS (Unity)</span>
+                            <span class="skill-tag learning">Shader Graph</span>
+                            <span class="skill-tag learning">Performance Optimization</span>
+                            <span class="skill-tag learning">Networking (Netcode for GameObjects)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience">
+            <div class="section-container">
+                <h2 class="section-title">Work Experience in <strong>Game Develop</strong>ment</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Jul 2025 - Sep 2025</span>
+                            <h3>Game Developer Intern (MR/AR)</h3>
+                            <h4>Gamistan • Bahawalpur, Pakistan</h4>
+                            <ul class="timeline-list">
+                                <li>Experienced with MRTK setup and configuration in <em>Unity</em> for Mixed Reality <strong>game develop</strong>ment.</li>
+                                <li>Worked on hand tracking, gaze, and controller-based interactions for HoloLens projects.</li>
+                                <li>Implemented spatial awareness features and object manipulation scripts.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">May 2025 - Jul 2025</span>
+                            <h3>Game Developer Intern (Mobile Support)</h3>
+                            <h4>Aksums-Technologies • Islamabad, Pakistan</h4>
+                            <ul class="timeline-list">
+                                <li>Worked on level updates and fixing scene-related bugs in existing mobile titles (<strong>Unity developer</strong> tasks).</li>
+                                <li>Updated and resolved issues with Google AdMob integration and SDK version compatibility.</li>
+                                <li>Assisted in improving scene stability and overall gameplay flow through code clean-up.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Feb 2025 - Jul 2025</span>
+                            <h3><strong>Jr Game Developer</strong> Intern (Prototyping)</h3>
+                            <h4>Feative Studio • Bahawalpur, Pakistan</h4>
+                            <ul class="timeline-list">
+                                <li>Contributed to various <strong>game develop</strong>ment prototypes, focusing on core gameplay loops and rapid iteration.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Sep 2024 - Jan 2025</span>
+                            <h3><strong>Unity Developer</strong> Intern (2D Mobile)</h3>
+                            <h4>EnlivensAI Solutions LLC • Bahawalpur, Pakistan</h4>
+                            <ul class="timeline-list">
+                                <li>Developed two complete 2D mobile games (Space Shooter, Bubble Shooter) from design brief to prototype.</li>
+                                <li>Designed player engagement loops and core gameplay mechanics for Android deployment.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="section-container">
+                <h2 class="section-title">Featured Projects (<em>Unity</em> & <em>Unreal Engine</em>)</h2>
+                <div class="projects-grid">
+                    <div class="project-card featured">
+                        <div class="project-badge">Featured</div>
+                        <div class="project-image project-image-1">
+                            <div class="project-overlay">
+                                <span>🎯</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Team Deathmatch (TDM) Multiplayer Shooter</h3>
+                            <p>4v4 multiplayer third-person shooter prototype. Built player controller, weapon system, health/respawn loop using Photon (<strong>Unity developer</strong> project).</p>
+                            <div class="project-tech">
+                                <span>Unity</span>
+                                <span>Photon PUN 2</span>
+                                <span>C#</span>
+                            </div>
+                            <div class="project-date">Sep - Nov 2024</div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image project-image-2">
+                            <div class="project-overlay">
+                                <span>🚗</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Open World Driving Game (<strong>Unity Developer</strong> Focus)</h3>
+                            <p>Ongoing <strong>game develop</strong> project focused on realistic car physics, environment design, and modular vehicle systems using third-party assets (RCC).</p>
+                            <div class="project-tech">
+                                <span>Unity</span>
+                                <span>RCC</span>
+                                <span>C#</span>
+                            </div>
+                            <div class="project-date">Current Project</div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image project-image-3">
+                            <div class="project-overlay">
+                                <span>🔫</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3><strong>Unreal Developer</strong> FPS Prototype</h3>
+                            <p>First-person shooter prototype demonstrating basic combat mechanics, ammo system, procedural recoil, and dynamic object destruction using Blueprints in <em>Unreal Engine 4</em>.</p>
+                            <div class="project-tech">
+                                <span>Unreal Engine 4</span>
+                                <span>Blueprints</span>
+                                <span>Physics</span>
+                            </div>
+                            <div class="project-date">Apr - May 2025</div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image project-image-4">
+                            <div class="project-overlay">
+                                <span>🚀</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>2D Mobile <strong>Game Develop</strong>ment Pack</h3>
+                            <p>Collection of mobile-focused 2D games, including AI-controlled enemy waves (Space Shooter) and level progression systems (Bubble Shooter).</p>
+                            <div class="project-tech">
+                                <span>Construct 2</span>
+                                <span>Mobile Deployment</span>
+                            </div>
+                            <div class="project-date">Feb - Apr 2025</div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image project-image-5">
+                            <div class="project-overlay">
+                                <span>🧟</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Zombie Shooter (3D)</h3>
+                            <p>A maintenance and update project involving AdMob SDK integration fixes, project stability improvements, and addressing performance regressions (<strong>Jr Game Developer</strong> experience).</p>
+                            <div class="project-tech">
+                                <span>Unity</span>
+                                <span>AdMob</span>
+                                <span>Optimization</span>
+                            </div>
+                            <div class="project-date">Real-Time Project</div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image project-image-6">
+                            <div class="project-overlay">
+                                <span>🦖</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Dino Hunting (3D)</h3>
+                            <p>Involved ad-related fixes, SDK upgrades, and contribution to minor level design updates and gameplay balancing for an existing title (<strong>Unity Developer</strong> work).</p>
+                            <div class="project-tech">
+                                <span>Unity</span>
+                                <span>AdMob</span>
+                                <span>Level Design</span>
+                            </div>
+                            <div class="project-date">Real-Time Project</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="section-container">
+                <h2 class="section-title">Connect with a <strong>Junior Game Developer</strong></h2>
+                <div class="contact-card">
+                    <h2>I'm currently seeking new opportunities!</h2>
+                    <p>Whether you have a <strong>jr game developer</strong> role, an internship, or just want to talk <strong>game develop</strong>ment, my inbox is always open. Let's build the next great game together!</p>
+
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <!-- Email Icon (using inline SVG for simplicity) -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5 8-5v10z"/>
+                            </svg>
+                            <span>ahadsaeed.dev@gmail.com</span>
+                        </div>
+                        <div class="contact-detail">
+                            <!-- Location Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <span>Bahawalpur, Pakistan</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/muhammad-ahad" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                            <!-- LinkedIn Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Muhammad Ahad. Dedicated <strong>jr game developer</strong> focused on <strong>game develop</strong>ment in <em>Unity</em> and <em>Unreal Engine</em>.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
